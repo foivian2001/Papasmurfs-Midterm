@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Papasmurfs Boost Manager - a client-side task management application for gaming boosting jobs."
+    >
+
+    <title>Papasmurfs | Boost Manager</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg custom-navbar">
+            <div class="container">
+
+                <a class="navbar-brand brand-logo" href="index.html">
+                    <span class="logo-mark">P</span>
+                    PAPASMURFS
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="tasks.html">Tasks</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="analytics.html">Analytics</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-3">
+                            <button
+                                id="darkModeButton"
+                                class="btn btn-outline-info btn-sm"
+                                type="button"
+                                aria-label="Toggle dark mode"
+                            >
+                                Dark Mode
+                            </button>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HERO / WELCOME SECTION
+        ========================== -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center min-vh-75">
+
+                    <div class="col-lg-7">
+                        <p class="section-label">PAPASMURFS BOOST MANAGER</p>
+
+                        <h1 class="display-4 fw-bold">
+                            Manage every boost.
+                            <span class="highlight-text">Stay on rank.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Papasmurfs Boost Manager is a simple internal task
+                            management system for organising gaming boosting jobs,
+                            deadlines and completed orders.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="tasks.html" class="btn btn-primary-custom btn-lg">
+                                Manage Tasks
+                            </a>
+
+                            <a href="analytics.html" class="btn btn-outline-light btn-lg">
+                                View Analytics
+                            </a>
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-5 mt-5 mt-lg-0">
+                        <div class="hero-card">
+
+                            <div class="hero-card-header">
+                                <span>BOOST STATUS</span>
+                                <span class="status-dot"></span>
+                            </div>
+
+                            <div class="status-item">
+                                <span>League of Legends</span>
+                                <span class="status-badge status-active">Active</span>
+                            </div>
+
+                            <div class="status-item">
+                                <span>Counter-Strike 2</span>
+                                <span class="status-badge status-pending">Pending</span>
+                            </div>
+
+                            <div class="status-item">
+                                <span>Fortnite</span>
+                                <span class="status-badge status-complete">Complete</span>
+                            </div>
+
+                            <div class="status-item">
+                                <span>GTA Online</span>
+                                <span class="status-badge status-active">Active</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             FEATURES SECTION
+        ========================== -->
+        <section class="content-section">
+            <div class="container">
+
+                <div class="section-heading text-center">
+                    <p class="section-label">CORE FEATURES</p>
+                    <h2>Everything needed to manage boosting tasks</h2>
+                    <p>
+                        A lightweight beta version of the Papasmurfs management
+                        system focused on simple client-side task organisation.
+                    </p>
+                </div>
+
+                <div class="row g-4 mt-3">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="feature-card">
+                            <div class="feature-number">01</div>
+                            <h3>Task Management</h3>
+                            <p>
+                                Add, edit, complete and delete gaming boosting
+                                tasks from one simple page.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="feature-card">
+                            <div class="feature-number">02</div>
+                            <h3>Filtering & Sorting</h3>
+                            <p>
+                                Filter jobs by status and priority and sort them
+                                by name or due date.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="feature-card">
+                            <div class="feature-number">03</div>
+                            <h3>Task Analytics</h3>
+                            <p>
+                                Quickly view completed, pending and high-priority
+                                boosting jobs.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =========================
+             LATEST ACTIVITY
+        ========================== -->
+        <section class="content-section activity-section">
+            <div class="container">
+
+                <div class="row g-4">
+
+                    <div class="col-lg-7">
+
+                        <div class="section-heading">
+                            <p class="section-label">LATEST ACTIVITY</p>
+                            <h2>Recent task updates</h2>
+                        </div>
+
+                        <div id="latestActivity" class="activity-list">
+                            <div class="activity-item">
+                                <div>
+                                    <strong>No activity yet</strong>
+                                    <p>
+                                        Add or update a task and the latest activity
+                                        will appear here.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================
+                         PUBLIC API
+                    ========================== -->
+                    <div class="col-lg-5">
+
+                        <div class="quote-card">
+                            <p class="section-label">DAILY MOTIVATION</p>
+                            <h2>Keep pushing.</h2>
+
+                            <blockquote id="quoteText">
+                                Loading motivational quote...
+                            </blockquote>
+
+                            <p id="quoteAuthor" class="quote-author"></p>
+
+                            <button
+                                id="newQuoteButton"
+                                class="btn btn-primary-custom"
+                                type="button"
+                            >
+                                New Quote
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="row align-items-center gy-3">
+
+                <div class="col-md-4">
+                    <div class="footer-brand">
+                        <span class="logo-mark">P</span>
+                        PAPASMURFS
+                    </div>
+                </div>
+
+                <div class="col-md-4 text-md-center">
+                    <p class="mb-0">
+                        &copy; 2026 Papasmurfs Boost Manager
+                    </p>
+                </div>
+
+                <div class="col-md-4 text-md-end">
+                    <a href="contact.html">Contact</a>
+                    <span class="footer-divider">|</span>
+                    <a href="about.html">About</a>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
