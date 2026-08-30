@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
 
     <meta
@@ -28,7 +27,6 @@
         rel="stylesheet"
         href="css/style.css"
     >
-
 </head>
 
 
@@ -51,7 +49,6 @@
                     PAPASMURFS
                 </a>
 
-
                 <button
                     class="navbar-toggler"
                     type="button"
@@ -64,7 +61,6 @@
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-
                 <div
                     class="collapse navbar-collapse"
                     id="mainNavigation"
@@ -73,46 +69,31 @@
                     <ul class="navbar-nav ms-auto align-items-lg-center">
 
                         <li class="nav-item">
-                            <a
-                                class="nav-link"
-                                href="index.html"
-                            >
+                            <a class="nav-link" href="index.html">
                                 Home
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a
-                                class="nav-link"
-                                href="tasks.html"
-                            >
+                            <a class="nav-link" href="tasks.html">
                                 Tasks
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a
-                                class="nav-link active"
-                                href="analytics.html"
-                            >
+                            <a class="nav-link active" href="analytics.html">
                                 Analytics
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a
-                                class="nav-link"
-                                href="about.html"
-                            >
+                            <a class="nav-link" href="about.html">
                                 About
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a
-                                class="nav-link"
-                                href="contact.html"
-                            >
+                            <a class="nav-link" href="contact.html">
                                 Contact
                             </a>
                         </li>
@@ -123,6 +104,7 @@
                                 id="darkModeButton"
                                 class="btn btn-outline-info btn-sm"
                                 type="button"
+                                aria-label="Toggle dark mode"
                             >
                                 Dark Mode
                             </button>
@@ -138,7 +120,6 @@
         </nav>
 
     </header>
-
 
 
     <main>
@@ -169,100 +150,73 @@
         </section>
 
 
-
         <!-- =========================================
-             SUMMARY CARDS
+             SUMMARY
         ========================================== -->
         <section class="pb-5">
 
             <div class="container">
 
-                <div
-                    class="row row-cols-1 row-cols-sm-2 row-cols-lg-5 g-3"
-                >
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-5 g-3">
 
                     <div class="col">
-
                         <div class="summary-card analytics-summary">
 
-                            <span>
-                                Total Jobs
-                            </span>
+                            <span>Total Jobs</span>
 
                             <strong id="analyticsTotalTasks">
                                 0
                             </strong>
 
                         </div>
-
                     </div>
 
-
                     <div class="col">
-
                         <div class="summary-card analytics-summary">
 
-                            <span>
-                                Completion Rate
-                            </span>
+                            <span>Completion Rate</span>
 
                             <strong id="completionRate">
                                 0%
                             </strong>
 
                         </div>
-
                     </div>
 
-
                     <div class="col">
-
                         <div class="summary-card analytics-summary">
 
-                            <span>
-                                Pending Payout
-                            </span>
+                            <span>Pending Payout</span>
 
                             <strong id="pendingPayout">
                                 €0.00
                             </strong>
 
                         </div>
-
                     </div>
 
-
                     <div class="col">
-
                         <div class="summary-card analytics-summary">
 
-                            <span>
-                                Completed Payout
-                            </span>
+                            <span>Completed Payout</span>
 
                             <strong id="completedPayout">
                                 €0.00
                             </strong>
 
                         </div>
-
                     </div>
 
-
                     <div class="col">
-
                         <div class="summary-card analytics-summary">
 
-                            <span>
-                                Average Payout
-                            </span>
+                            <span>Average Payout</span>
 
                             <strong id="averagePayout">
                                 €0.00
                             </strong>
 
                         </div>
-
                     </div>
 
                 </div>
@@ -272,9 +226,8 @@
         </section>
 
 
-
         <!-- =========================================
-             ANALYTICS CHARTS
+             CHARTS
         ========================================== -->
         <section class="content-section activity-section">
 
@@ -300,8 +253,6 @@
 
                 <div class="row g-4">
 
-
-                    <!-- STATUS CHART -->
                     <div class="col-lg-4">
 
                         <div class="analytics-card">
@@ -329,8 +280,6 @@
                     </div>
 
 
-
-                    <!-- PRIORITY CHART -->
                     <div class="col-lg-4">
 
                         <div class="analytics-card">
@@ -358,8 +307,6 @@
                     </div>
 
 
-
-                    <!-- GAME CHART -->
                     <div class="col-lg-4">
 
                         <div class="analytics-card">
@@ -392,7 +339,6 @@
             </div>
 
         </section>
-
 
 
         <!-- =========================================
@@ -438,7 +384,6 @@
 
                         </thead>
 
-
                         <tbody id="boosterTableBody">
 
                             <tr>
@@ -461,7 +406,6 @@
             </div>
 
         </section>
-
 
 
         <!-- =========================================
@@ -487,7 +431,6 @@
 
                 </div>
 
-
                 <div
                     id="deadlineList"
                     class="deadline-list"
@@ -510,9 +453,9 @@
     </main>
 
 
-
     <!-- =========================================
          FOOTER
+         ONLY NEW CHANGE
     ========================================== -->
     <footer class="site-footer">
 
@@ -523,17 +466,11 @@
                 <div class="col-md-4">
 
                     <div class="footer-brand">
-
-                        <span class="logo-mark">
-                            P
-                        </span>
-
+                        <span class="logo-mark">P</span>
                         PAPASMURFS
-
                     </div>
 
                 </div>
-
 
                 <div class="col-md-4 text-md-center">
 
@@ -541,21 +478,41 @@
                         &copy; 2026 Papasmurfs Staff Boost Manager
                     </p>
 
-                </div>
+                    <a
+                        href="mailto:papasmurfs@gmail.com"
+                        class="footer-email"
+                    >
+                        papasmurfs@gmail.com
+                    </a>
 
+                </div>
 
                 <div class="col-md-4 text-md-end">
 
-                    <a href="contact.html">
-                        Contact
+                    <a
+                        href="https://www.instagram.com/foibos_nk/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Papasmurfs Instagram"
+                    >
+                        Instagram
                     </a>
 
-                    <span class="footer-divider">
-                        |
-                    </span>
+                    <span class="footer-divider">|</span>
 
-                    <a href="about.html">
-                        About
+                    <a
+                        href="https://discord.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Papasmurfs Discord"
+                    >
+                        Discord
+                    </a>
+
+                    <span class="footer-divider">|</span>
+
+                    <a href="contact.html">
+                        Contact
                     </a>
 
                 </div>
@@ -567,22 +524,18 @@
     </footer>
 
 
-
     <!-- Bootstrap -->
     <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     ></script>
-
 
     <!-- Chart.js -->
     <script
         src="https://cdn.jsdelivr.net/npm/chart.js"
     ></script>
 
-
     <!-- Shared JavaScript -->
     <script src="js/main.js"></script>
-
 
     <!-- Analytics JavaScript -->
     <script src="js/analytics.js"></script>

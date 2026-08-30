@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
 
     <meta
@@ -11,30 +12,47 @@
 
     <meta
         name="description"
-        content="Papasmurfs internal staff application for managing gaming boosting jobs."
+        content="Papasmurfs staff task manager for organising boosting jobs, boosters, deadlines, priorities and payouts."
     >
 
-    <title>Papasmurfs | Boosting Tasks</title>
+    <title>Papasmurfs | Tasks</title>
 
+
+    <!-- Bootstrap -->
     <link
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet"
     >
 
-    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Custom CSS -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
 </head>
+
 
 <body>
 
-    <!-- NAVIGATION -->
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
     <header class="sticky-top">
+
         <nav class="navbar navbar-expand-lg custom-navbar">
+
             <div class="container">
 
-                <a class="navbar-brand brand-logo" href="index.html">
+                <a
+                    class="navbar-brand brand-logo"
+                    href="index.html"
+                >
                     <span class="logo-mark">P</span>
                     PAPASMURFS
                 </a>
+
 
                 <button
                     class="navbar-toggler"
@@ -45,46 +63,81 @@
                     aria-expanded="false"
                     aria-label="Toggle navigation"
                 >
+
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
+
 
                 <div
                     class="collapse navbar-collapse"
                     id="mainNavigation"
                 >
+
                     <ul class="navbar-nav ms-auto align-items-lg-center">
 
                         <li class="nav-item">
-                            <a class="nav-link" href="index.html">
+
+                            <a
+                                class="nav-link"
+                                href="index.html"
+                            >
                                 Home
                             </a>
+
                         </li>
 
+
                         <li class="nav-item">
-                            <a class="nav-link active" href="tasks.html">
+
+                            <a
+                                class="nav-link active"
+                                href="tasks.html"
+                            >
                                 Tasks
                             </a>
+
                         </li>
 
+
                         <li class="nav-item">
-                            <a class="nav-link" href="analytics.html">
+
+                            <a
+                                class="nav-link"
+                                href="analytics.html"
+                            >
                                 Analytics
                             </a>
+
                         </li>
 
+
                         <li class="nav-item">
-                            <a class="nav-link" href="about.html">
+
+                            <a
+                                class="nav-link"
+                                href="about.html"
+                            >
                                 About
                             </a>
+
                         </li>
+
 
                         <li class="nav-item">
-                            <a class="nav-link" href="contact.html">
+
+                            <a
+                                class="nav-link"
+                                href="contact.html"
+                            >
                                 Contact
                             </a>
+
                         </li>
 
+
                         <li class="nav-item ms-lg-3">
+
                             <button
                                 id="darkModeButton"
                                 class="btn btn-outline-info btn-sm"
@@ -92,107 +145,173 @@
                             >
                                 Dark Mode
                             </button>
+
                         </li>
 
                     </ul>
+
                 </div>
 
             </div>
+
         </nav>
+
     </header>
+
 
 
     <main>
 
-        <!-- PAGE HEADER -->
+        <!-- =========================================
+             PAGE HEADER
+        ========================================== -->
         <section class="page-header">
+
             <div class="container">
 
                 <p class="section-label">
                     STAFF OPERATIONS
                 </p>
 
-                <h1 class="fw-bold">
+                <h1>
                     Boosting Tasks
                 </h1>
 
                 <p>
+
                     Manage assigned boosting jobs, deadlines,
                     priorities and staff payouts.
+
                 </p>
 
             </div>
+
         </section>
 
 
-        <!-- SUMMARY -->
-        <section class="pb-4">
+
+        <!-- =========================================
+             SUMMARY
+        ========================================== -->
+        <section class="pb-5">
+
             <div class="container">
 
-                <div class="row g-3">
+                <div class="row row-cols-2 row-cols-lg-4 g-3">
 
-                    <div class="col-6 col-lg-3">
+
+                    <div class="col">
+
                         <div class="summary-card">
-                            <span>Total Tasks</span>
-                            <strong id="totalTasks">0</strong>
+
+                            <span>
+                                Total Tasks
+                            </span>
+
+                            <strong id="totalTasks">
+                                0
+                            </strong>
+
                         </div>
+
                     </div>
 
-                    <div class="col-6 col-lg-3">
+
+
+                    <div class="col">
+
                         <div class="summary-card">
-                            <span>Pending</span>
-                            <strong id="pendingTasks">0</strong>
+
+                            <span>
+                                Pending
+                            </span>
+
+                            <strong id="pendingTasks">
+                                0
+                            </strong>
+
                         </div>
+
                     </div>
 
-                    <div class="col-6 col-lg-3">
+
+
+                    <div class="col">
+
                         <div class="summary-card">
-                            <span>Completed</span>
-                            <strong id="completedTasks">0</strong>
+
+                            <span>
+                                Completed
+                            </span>
+
+                            <strong id="completedTasks">
+                                0
+                            </strong>
+
                         </div>
+
                     </div>
 
-                    <div class="col-6 col-lg-3">
+
+
+                    <div class="col">
+
                         <div class="summary-card">
-                            <span>Total Payout</span>
-                            <strong id="totalPayout">€0.00</strong>
+
+                            <span>
+                                Total Payout
+                            </span>
+
+                            <strong id="totalPayout">
+                                €0.00
+                            </strong>
+
                         </div>
+
                     </div>
 
                 </div>
 
             </div>
+
         </section>
 
 
-        <!-- CREATE TASK -->
-        <section class="content-section pt-4">
+
+        <!-- =========================================
+             TASK FORM
+        ========================================== -->
+        <section class="content-section">
 
             <div class="container">
 
-                <div class="task-panel">
+                <div class="task-form-panel">
 
                     <div class="section-heading">
 
                         <p class="section-label">
-                            NEW BOOST JOB
+                            NEW JOB
                         </p>
 
-                        <h2 id="formTitle">
-                            Create Boosting Task
+                        <h2>
+                            Add Boosting Task
                         </h2>
 
                         <p>
-                            Enter the details of a customer boosting job
-                            and assign it to a Papasmurfs booster.
+
+                            Add a customer boosting job and assign it
+                            to a member of the Papasmurfs team.
+
                         </p>
 
                     </div>
 
 
+
                     <form id="taskForm">
 
                         <div class="row g-4">
+
 
                             <!-- GAME -->
                             <div class="col-md-6">
@@ -204,13 +323,15 @@
                                     Game
                                 </label>
 
+
                                 <select
                                     id="taskGame"
-                                    class="form-select custom-input"
+                                    class="form-select"
                                     required
                                 >
+
                                     <option value="">
-                                        Choose game
+                                        Select Game
                                     </option>
 
                                     <option value="League of Legends">
@@ -228,9 +349,11 @@
                                     <option value="GTA Online">
                                         GTA Online
                                     </option>
+
                                 </select>
 
                             </div>
+
 
 
                             <!-- TASK NAME -->
@@ -243,15 +366,17 @@
                                     Task Name
                                 </label>
 
+
                                 <input
                                     type="text"
                                     id="taskName"
-                                    class="form-control custom-input"
-                                    placeholder="Example: Gold to Platinum Boost"
+                                    class="form-control"
+                                    placeholder="Example: Gold to Diamond Rank Boost"
                                     required
                                 >
 
                             </div>
+
 
 
                             <!-- BOOSTER -->
@@ -264,13 +389,15 @@
                                     Assigned Booster
                                 </label>
 
+
                                 <select
                                     id="taskBooster"
-                                    class="form-select custom-input"
+                                    class="form-select"
                                     required
                                 >
+
                                     <option value="">
-                                        Choose booster
+                                        Select Booster
                                     </option>
 
                                     <option value="Alex">
@@ -288,9 +415,11 @@
                                     <option value="Niko">
                                         Niko
                                     </option>
+
                                 </select>
 
                             </div>
+
 
 
                             <!-- PAYOUT -->
@@ -303,17 +432,19 @@
                                     Job Payout (€)
                                 </label>
 
+
                                 <input
                                     type="number"
                                     id="taskPayout"
-                                    class="form-control custom-input"
+                                    class="form-control"
                                     min="1"
                                     step="0.01"
-                                    placeholder="Example: 45.00"
+                                    placeholder="Example: 45"
                                     required
                                 >
 
                             </div>
+
 
 
                             <!-- DESCRIPTION -->
@@ -326,19 +457,21 @@
                                     Description
                                 </label>
 
+
                                 <textarea
                                     id="taskDescription"
-                                    class="form-control custom-input"
-                                    rows="3"
-                                    placeholder="Example: Boost customer account from Gold III to Platinum IV"
+                                    class="form-control"
+                                    rows="4"
+                                    placeholder="Enter the boosting job details..."
                                     required
                                 ></textarea>
 
                             </div>
 
 
+
                             <!-- DEADLINE -->
-                            <div class="col-md-8">
+                            <div class="col-md-6">
 
                                 <label
                                     for="dueDate"
@@ -347,34 +480,38 @@
                                     Deadline
                                 </label>
 
+
                                 <input
                                     type="date"
                                     id="dueDate"
-                                    class="form-control custom-input"
+                                    class="form-control"
                                     required
                                 >
 
-                                <div class="date-shortcuts mt-2">
+
+                                <div class="date-shortcuts">
 
                                     <button
                                         type="button"
-                                        class="btn btn-sm btn-outline-info date-button"
+                                        class="date-button"
                                         data-days="1"
                                     >
                                         Tomorrow
                                     </button>
 
+
                                     <button
                                         type="button"
-                                        class="btn btn-sm btn-outline-info date-button"
+                                        class="date-button"
                                         data-days="3"
                                     >
                                         +3 Days
                                     </button>
 
+
                                     <button
                                         type="button"
-                                        class="btn btn-sm btn-outline-info date-button"
+                                        class="date-button"
                                         data-days="7"
                                     >
                                         +7 Days
@@ -382,15 +519,12 @@
 
                                 </div>
 
-                                <small class="form-help">
-                                    Use the calendar or choose a quick deadline.
-                                </small>
-
                             </div>
 
 
+
                             <!-- PRIORITY -->
-                            <div class="col-md-4">
+                            <div class="col-md-6">
 
                                 <label
                                     for="taskPriority"
@@ -399,13 +533,15 @@
                                     Priority
                                 </label>
 
+
                                 <select
                                     id="taskPriority"
-                                    class="form-select custom-input"
+                                    class="form-select"
                                     required
                                 >
+
                                     <option value="">
-                                        Choose priority
+                                        Select Priority
                                     </option>
 
                                     <option value="High">
@@ -419,9 +555,11 @@
                                     <option value="Low">
                                         Low
                                     </option>
+
                                 </select>
 
                             </div>
+
 
 
                             <!-- BUTTONS -->
@@ -432,13 +570,14 @@
                                     type="submit"
                                     class="btn btn-primary-custom"
                                 >
-                                    Add Boosting Task
+                                    Add Task
                                 </button>
+
 
                                 <button
                                     id="cancelEditButton"
                                     type="button"
-                                    class="btn btn-outline-secondary ms-2 d-none"
+                                    class="btn btn-outline-custom ms-2 d-none"
                                 >
                                     Cancel Edit
                                 </button>
@@ -456,48 +595,37 @@
         </section>
 
 
-        <!-- TASK LIST -->
-        <section class="content-section activity-section">
+
+        <!-- =========================================
+             FILTERING / SORTING
+        ========================================== -->
+        <section class="content-section">
 
             <div class="container">
 
-                <div class="section-heading">
-
-                    <p class="section-label">
-                        STAFF TASK QUEUE
-                    </p>
-
-                    <h2>
-                        Current Boosting Jobs
-                    </h2>
-
-                    <p>
-                        View and manage jobs assigned to Papasmurfs boosters.
-                    </p>
-
-                </div>
-
-
-                <!-- FILTERS -->
                 <div class="filter-panel">
 
                     <div class="row g-3">
 
+
+                        <!-- STATUS -->
                         <div class="col-md-4">
 
                             <label
                                 for="statusFilter"
                                 class="form-label"
                             >
-                                Filter by Status
+                                Status
                             </label>
+
 
                             <select
                                 id="statusFilter"
-                                class="form-select custom-input"
+                                class="form-select"
                             >
+
                                 <option value="All">
-                                    All
+                                    All Tasks
                                 </option>
 
                                 <option value="Pending">
@@ -507,26 +635,31 @@
                                 <option value="Completed">
                                     Completed
                                 </option>
+
                             </select>
 
                         </div>
 
 
+
+                        <!-- PRIORITY -->
                         <div class="col-md-4">
 
                             <label
                                 for="priorityFilter"
                                 class="form-label"
                             >
-                                Filter by Priority
+                                Priority
                             </label>
+
 
                             <select
                                 id="priorityFilter"
-                                class="form-select custom-input"
+                                class="form-select"
                             >
+
                                 <option value="All">
-                                    All
+                                    All Priorities
                                 </option>
 
                                 <option value="High">
@@ -540,26 +673,31 @@
                                 <option value="Low">
                                     Low
                                 </option>
+
                             </select>
 
                         </div>
 
 
+
+                        <!-- SORT -->
                         <div class="col-md-4">
 
                             <label
                                 for="sortTasks"
                                 class="form-label"
                             >
-                                Sort Tasks
+                                Sort By
                             </label>
+
 
                             <select
                                 id="sortTasks"
-                                class="form-select custom-input"
+                                class="form-select"
                             >
+
                                 <option value="None">
-                                    Default
+                                    None
                                 </option>
 
                                 <option value="Name">
@@ -571,8 +709,9 @@
                                 </option>
 
                                 <option value="Payout">
-                                    Highest Payout
+                                    Payout
                                 </option>
+
                             </select>
 
                         </div>
@@ -581,35 +720,100 @@
 
                 </div>
 
+            </div>
 
-                <!-- TABLE -->
-                <div class="table-responsive mt-4">
+        </section>
+
+
+
+        <!-- =========================================
+             TASK TABLE
+        ========================================== -->
+        <section class="content-section activity-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        TASK QUEUE
+                    </p>
+
+                    <h2>
+                        Current Boosting Jobs
+                    </h2>
+
+                    <p>
+
+                        View, edit, complete or delete jobs
+                        currently stored in the staff portal.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="table-responsive">
 
                     <table class="table task-table align-middle">
 
                         <thead>
+
                             <tr>
-                                <th>Game</th>
-                                <th>Task</th>
-                                <th>Booster</th>
-                                <th>Description</th>
-                                <th>Deadline</th>
-                                <th>Payout</th>
-                                <th>Priority</th>
-                                <th>Status</th>
-                                <th>Actions</th>
+
+                                <th>
+                                    Game
+                                </th>
+
+                                <th>
+                                    Task
+                                </th>
+
+                                <th>
+                                    Booster
+                                </th>
+
+                                <th>
+                                    Description
+                                </th>
+
+                                <th>
+                                    Deadline
+                                </th>
+
+                                <th>
+                                    Payout
+                                </th>
+
+                                <th>
+                                    Priority
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Actions
+                                </th>
+
                             </tr>
+
                         </thead>
+
 
                         <tbody id="taskTableBody">
 
                             <tr>
+
                                 <td
                                     colspan="9"
                                     class="text-center"
                                 >
-                                    No boosting tasks added yet.
+                                    No tasks available.
                                 </td>
+
                             </tr>
 
                         </tbody>
@@ -625,38 +829,88 @@
     </main>
 
 
-    <!-- FOOTER -->
+
+    <!-- =========================================
+         FOOTER
+         ONLY ADDITION
+    ========================================== -->
     <footer class="site-footer">
 
         <div class="container">
 
             <div class="row align-items-center gy-3">
 
+
                 <div class="col-md-4">
+
                     <div class="footer-brand">
-                        <span class="logo-mark">P</span>
+
+                        <span class="logo-mark">
+                            P
+                        </span>
+
                         PAPASMURFS
+
                     </div>
+
                 </div>
 
+
+
                 <div class="col-md-4 text-md-center">
+
                     <p class="mb-0">
+
                         &copy; 2026 Papasmurfs Staff Boost Manager
+
                     </p>
+
+
+                    <a
+                        href="mailto:papasmurfs@gmail.com"
+                        class="footer-email"
+                    >
+                        papasmurfs@gmail.com
+                    </a>
+
                 </div>
+
+
 
                 <div class="col-md-4 text-md-end">
 
-                    <a href="contact.html">
-                        Contact
+                    <a
+                        href="https://www.instagram.com/foibos_nk/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Papasmurfs Instagram"
+                    >
+                        Instagram
                     </a>
+
 
                     <span class="footer-divider">
                         |
                     </span>
 
-                    <a href="about.html">
-                        About
+
+                    <a
+                        href="https://discord.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Papasmurfs Discord"
+                    >
+                        Discord
+                    </a>
+
+
+                    <span class="footer-divider">
+                        |
+                    </span>
+
+
+                    <a href="contact.html">
+                        Contact
                     </a>
 
                 </div>
@@ -668,11 +922,18 @@
     </footer>
 
 
+
+    <!-- Bootstrap -->
     <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     ></script>
 
+
+    <!-- Shared JavaScript -->
     <script src="js/main.js"></script>
+
+
+    <!-- Tasks JavaScript -->
     <script src="js/tasks.js"></script>
 
 </body>

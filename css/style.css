@@ -1218,3 +1218,536 @@ body.light-mode .site-footer {
         align-items: flex-start;
     }
 }
+
+/* ==================================================
+   ABOUT PAGE
+================================================== */
+
+.about-text {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+
+/* ---------- ABOUT FEATURE CARD ---------- */
+
+.about-highlight-card {
+    padding: 32px;
+
+    border: 1px solid rgba(139, 92, 246, 0.30);
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(139, 92, 246, 0.15),
+            rgba(32, 227, 255, 0.05)
+        );
+}
+
+.about-highlight-card h3 {
+    margin-bottom: 22px;
+    font-weight: 800;
+}
+
+.about-feature-list {
+    padding-left: 20px;
+    margin-bottom: 28px;
+
+    color: var(--text-muted);
+}
+
+.about-feature-list li {
+    margin-bottom: 12px;
+}
+
+
+/* ---------- TEAM ---------- */
+
+.team-card {
+    height: 100%;
+
+    padding: 28px 22px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    background-color: var(--background-card);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+
+    border-color:
+        rgba(32, 227, 255, 0.35);
+}
+
+.team-avatar {
+    width: 90px;
+    height: 90px;
+
+    margin-bottom: 20px;
+
+    border: 3px solid
+        rgba(32, 227, 255, 0.30);
+
+    border-radius: 50%;
+}
+
+.team-card h3 {
+    margin-bottom: 5px;
+
+    font-size: 1.2rem;
+
+    font-weight: 800;
+}
+
+.team-role {
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: var(--cyan);
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+}
+
+.team-card p {
+    margin-bottom: 0;
+
+    color: var(--text-muted);
+
+    line-height: 1.6;
+
+    font-size: 0.9rem;
+}
+
+
+/* ---------- TESTIMONIAL CAROUSEL ---------- */
+
+.testimonial-carousel {
+    max-width: 850px;
+
+    margin: 35px auto 0;
+}
+
+.testimonial-slide {
+    min-height: 280px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 55px 90px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(139, 92, 246, 0.12),
+            rgba(32, 227, 255, 0.05)
+        );
+}
+
+.testimonial-quote {
+    max-width: 650px;
+
+    margin-bottom: 22px;
+
+    font-size: 1.3rem;
+
+    line-height: 1.7;
+}
+
+.testimonial-slide strong {
+    color: var(--cyan);
+}
+
+.testimonial-slide span {
+    margin-top: 4px;
+
+    color: var(--text-muted);
+
+    font-size: 0.85rem;
+}
+
+
+/* ---------- MOBILE ABOUT ---------- */
+
+@media (max-width: 576px) {
+
+    .testimonial-slide {
+        min-height: 330px;
+
+        padding: 50px 55px;
+    }
+
+    .testimonial-quote {
+        font-size: 1.05rem;
+    }
+}
+
+/* ==================================================
+   BOOSTER APPLICATION
+================================================== */
+
+.booster-apply-button {
+    min-width: 260px;
+}
+
+.application-note {
+    max-width: 500px;
+
+    margin-top: 12px;
+
+    color: var(--text-muted);
+
+    font-size: 0.9rem;
+}
+
+
+/* ---------- MODAL ---------- */
+
+.booster-modal {
+    border: 1px solid var(--border);
+
+    border-radius: 16px;
+
+    background-color: var(--background-card);
+
+    color: var(--text-main);
+}
+
+.booster-modal .modal-header {
+    padding: 24px 28px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.booster-modal .modal-body {
+    padding: 28px;
+}
+
+.booster-modal .modal-title {
+    font-weight: 800;
+}
+
+.application-intro {
+    margin-bottom: 25px;
+
+    color: var(--text-muted);
+}
+
+
+/* ---------- SUCCESS ---------- */
+
+.application-success {
+    padding: 30px;
+
+    border: 1px solid rgba(40, 209, 124, 0.30);
+
+    border-radius: 12px;
+
+    background-color: rgba(40, 209, 124, 0.08);
+}
+
+.application-success h3 {
+    color: var(--success);
+
+    font-weight: 800;
+}
+
+.application-success p {
+    color: var(--text-muted);
+}
+
+/* ==================================================
+   CONTACT PAGE
+================================================== */
+
+.contact-form-card,
+.contact-info-card {
+    height: 100%;
+
+    padding: 32px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 16px;
+
+    background-color: var(--background-card);
+}
+
+
+/* ---------- VALIDATION ---------- */
+
+.form-error {
+    min-height: 20px;
+
+    margin-top: 6px;
+
+    color: var(--danger);
+
+    font-size: 0.82rem;
+}
+
+
+/* ---------- CONTACT INFO ---------- */
+
+.contact-info-intro {
+    margin-bottom: 28px;
+
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+.contact-detail {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 16px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-icon {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background-color:
+        rgba(32, 227, 255, 0.10);
+
+    color: var(--cyan);
+
+    font-size: 1.2rem;
+}
+
+.contact-detail span {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: var(--text-muted);
+
+    font-size: 0.8rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+.contact-detail a {
+    color: var(--text-main);
+
+    font-weight: 700;
+}
+
+.contact-detail a:hover {
+    color: var(--cyan);
+}
+
+.contact-detail p {
+    margin: 0;
+
+    color: var(--text-main);
+}
+
+
+/* ---------- SOCIAL LINKS ---------- */
+
+.social-section {
+    margin-top: 28px;
+}
+
+.social-section h3 {
+    margin-bottom: 15px;
+
+    font-size: 1rem;
+
+    font-weight: 800;
+}
+
+.social-links {
+    display: flex;
+
+    gap: 12px;
+}
+
+.social-links a {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 44px;
+
+    height: 44px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    background-color: var(--background-secondary);
+
+    color: var(--text-main);
+
+    font-size: 1.2rem;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--cyan);
+
+    color: var(--cyan);
+}
+
+
+/* ---------- GOOGLE MAP ---------- */
+
+.map-container {
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    border-radius: 16px;
+}
+
+.map-container iframe {
+    display: block;
+}
+
+
+/* ---------- CONFIRMATION ---------- */
+
+.confirmation-details {
+    margin: 25px 0;
+
+    padding: 20px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    background-color: var(--background-secondary);
+}
+
+.confirmation-details div {
+    margin-bottom: 16px;
+}
+
+.confirmation-details div:last-child {
+    margin-bottom: 0;
+}
+
+.confirmation-details span {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: var(--cyan);
+
+    font-size: 0.78rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+.confirmation-details strong {
+    color: var(--text-main);
+}
+
+.confirmation-details p {
+    margin: 0;
+
+    color: var(--text-main);
+
+    white-space: pre-wrap;
+}
+
+.confirmation-note {
+    color: var(--text-muted);
+}
+
+
+/* ---------- FOOTER CONTACT ---------- */
+
+.footer-email {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 0.8rem;
+}
+
+
+/* ---------- MOBILE CONTACT ---------- */
+
+@media (max-width: 576px) {
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 22px;
+    }
+
+}
+/* ==================================================
+   OUTLINE BUTTON VISIBILITY FIX
+================================================== */
+
+.btn-outline-custom {
+    color: #20e3ff !important;
+    background-color: rgba(32, 227, 255, 0.08) !important;
+    border: 2px solid #20e3ff !important;
+
+    font-weight: 700;
+}
+
+.btn-outline-custom:hover {
+    color: #090b10 !important;
+    background-color: #20e3ff !important;
+    border-color: #20e3ff !important;
+}
